@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+import utils.transport
+import utils.session
 #
 # restic documentation build configuration file, created by
 # sphinx-quickstart on Fri Apr 14 22:44:43 2017.
